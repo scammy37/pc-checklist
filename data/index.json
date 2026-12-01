@@ -143,6 +143,15 @@
       "updatedAt": "2026-12-01T00:08:50.306Z",
       "doneCount": 0,
       "totalCount": 30
+    },
+    {
+      "ticket": "MICHAEL-ZAGAME-1234",
+      "status": "in_progress",
+      "createdBy": "Michael Zagame",
+      "createdAt": "2026-12-01T14:30:15.482Z",
+      "updatedAt": "2026-12-01T14:30:15.482Z",
+      "doneCount": 0,
+      "totalCount": 30
     }
   ]
 }
