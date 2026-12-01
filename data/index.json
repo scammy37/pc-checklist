@@ -134,6 +134,15 @@
       "updatedAt": "2026-10-07T15:42:38.862Z",
       "doneCount": 0,
       "totalCount": 30
+    },
+    {
+      "ticket": "JAMES-MARTUCCI-666",
+      "status": "in_progress",
+      "createdBy": "James Martucci",
+      "createdAt": "2026-12-01T00:08:50.306Z",
+      "updatedAt": "2026-12-01T00:08:50.306Z",
+      "doneCount": 0,
+      "totalCount": 30
     }
   ]
 }
