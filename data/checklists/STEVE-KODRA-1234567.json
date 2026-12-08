@@ -10,9 +10,9 @@
       "steps": [
         "Verify all required information is completed in the ticket."
       ],
-      "done": false,
-      "by": null,
-      "at": null
+      "done": true,
+      "by": "Steve Kodra",
+      "at": "2026-12-08T19:14:17.671Z"
     },
     {
       "id": 2,
