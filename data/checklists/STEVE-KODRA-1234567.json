@@ -22,9 +22,9 @@
       "steps": [
         "Advise user to backup their data to OneDrive. For dead machines, try to get the files if possible."
       ],
-      "done": false,
-      "by": null,
-      "at": null
+      "done": true,
+      "by": "Steve Kodra",
+      "at": "2026-12-08T19:14:20.161Z"
     },
     {
       "id": 3,
