@@ -152,6 +152,15 @@
       "updatedAt": "2026-12-01T14:34:06.410Z",
       "doneCount": 7,
       "totalCount": 30
+    },
+    {
+      "ticket": "STEVE-KODRA-1234567",
+      "status": "in_progress",
+      "createdBy": "Steve Kodra",
+      "createdAt": "2026-12-08T19:14:00.578Z",
+      "updatedAt": "2026-12-08T19:14:00.578Z",
+      "doneCount": 0,
+      "totalCount": 30
     }
   ]
 }
